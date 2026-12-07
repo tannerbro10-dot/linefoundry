@@ -1,14 +1,31 @@
 {
   "success": true,
-  "generatedAt": "2026-12-07T03:29:55.599Z",
+  "generatedAt": "2026-12-07T15:18:58.756Z",
   "inputArticleCount": 20,
-  "includedArticleCount": 0,
-  "excludedArticleCount": 20,
+  "includedArticleCount": 1,
+  "excludedArticleCount": 19,
   "extractionFailureCount": 0,
-  "propCount": 0,
-  "publishedWeek3SignalCount": 0,
-  "props": [],
-  "includedArticles": [],
+  "propCount": 1,
+  "publishedWeek3SignalCount": 1,
+  "props": [
+    {
+      "player": "Travis Kelce receptions",
+      "market": "Receptions",
+      "side": "OVER",
+      "line": 4.5,
+      "week": 3,
+      "source": {
+        "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games"
+      }
+    }
+  ],
+  "includedArticles": [
+    {
+      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
+      "title": "NFL Week 3 betting guide: Analysis and top plays for Sunday's games - ESPN",
+      "week": 3
+    }
+  ],
   "excludedArticles": [
     {
       "url": "https://www.wagertalk.com/news/nfl/player-props-week-4-best-qb-rb-wr-touchdown-prop-picks/",
@@ -17,7 +34,7 @@
     },
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50053878/week-4-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "",
+      "title": "Week 4 NFL best bets, analysis, game picks and props - ESPN",
       "week": 4
     },
     {
@@ -41,11 +58,6 @@
       "week": 4
     },
     {
-      "url": "https://www.fantasypros.com/2026/01/nfl-wild-card-weekend-player-props-bets/",
-      "title": "NFL Player Props, Bets, Odds, Picks & Predictions (2025)",
-      "week": 14
-    },
-    {
       "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
       "week": 13
     },
@@ -60,9 +72,9 @@
       "week": 13
     },
     {
-      "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-1-2026/",
-      "title": "NFL Betting Primer, Picks & Predictions: Week 1 (2026) | BettingPros",
-      "week": 1
+      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "title": "Week 10 NFL best bets, analysis, game picks and props - ESPN",
+      "week": 10
     },
     {
       "url": "https://www.sportsgamblingpodcast.com/2026/12/01/football-pick-of-the-day-december-1st-nfl-week-13-prop-bet/",
@@ -78,13 +90,13 @@
       "week": 13
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
-      "title": "",
-      "week": null
-    },
-    {
       "url": "https://www.sportsgamblingpodcast.com/2026/11/29/football-pick-of-the-day-november-30th-nfl-week-12-prop-bet/",
       "week": 12
+    },
+    {
+      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
+      "title": "2026 NFL Thanksgiving preview: Picks, predictions, schedule - ESPN",
+      "week": 13
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-11-best-bets-expert-picks-bucs-live-touchdown-underdogs",
@@ -92,18 +104,18 @@
       "week": 11
     },
     {
-      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "",
-      "week": 3
-    },
-    {
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-12-best-bets-expert-picks-back-chiefs-josh-allen-thanksgiving",
-      "title": "2026 NFL Week 12 Best Bets, Expert Picks: Back Chiefs, Josh Allen On Thanksgiving | FOX Sports",
-      "week": 12
+      "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+      "title": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines - ESPN",
+      "week": 13
     },
     {
       "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-commanders-vs-cardinals-week-12-2026/",
       "title": "Best NFL Player Props & Picks: Commanders vs. Cardinals (Week 12) | BettingPros",
+      "week": 12
+    },
+    {
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-12-best-bets-expert-picks-back-chiefs-josh-allen-thanksgiving",
+      "title": "2026 NFL Week 12 Best Bets, Expert Picks: Back Chiefs, Josh Allen On Thanksgiving | FOX Sports",
       "week": 12
     }
   ],
