@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-08T18:22:42.297Z",
+  "generatedAt": "2026-12-09T04:46:43.020Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -36,11 +36,6 @@
       "week": 4
     },
     {
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-jaguars-vs-bears-week-13-2026/",
-      "title": "Best NFL Player Props & Picks: Jaguars vs. Bears (Week 13) | BettingPros",
-      "week": 13
-    },
-    {
       "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-chargers-vs-buccaneers-week-13-2026/",
       "title": "Best NFL Player Props & Picks: Chargers vs. Buccaneers (Week 13) | BettingPros",
       "week": 13
@@ -51,10 +46,6 @@
       "week": 13
     },
     {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "week": 13
-    },
-    {
       "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-dolphins-vs-broncos-week-13-2026/",
       "title": "Best NFL Player Props & Picks: Dolphins vs. Broncos (Week 13) | BettingPros",
       "week": 13
@@ -62,24 +53,30 @@
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-betting-guide",
       "title": "2026 Super Bowl Betting Guide: How to Bet, Fun Props, Expert Picks, and More | FOX Sports",
+      "week": 14
+    },
+    {
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
       "week": 13
+    },
+    {
+      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "title": "",
+      "week": 10
+    },
+    {
+      "url": "https://www.dimers.com/nfl/props",
+      "title": "Best NFL Player Props Today & NFL Prop Bets",
+      "week": 14
     },
     {
       "url": "https://www.sportsgamblingpodcast.com/2026/12/01/football-pick-of-the-day-december-1st-nfl-week-13-prop-bet/",
       "week": 13
     },
     {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/03/nfl-picks-week-13-ep-2745/",
-      "week": 13
-    },
-    {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
       "title": "2026 NFL Week 10 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Patriots, Steelers vs Bengals - NBC Sports",
       "week": 10
-    },
-    {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/02/nfl-week-13-thursday-night-football-player-props-12-2-26-nfl-bets-player-props-and-predictions-the-propcast-ep-597/",
-      "week": 13
     },
     {
       "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-panthers-vs-vikings-week-13-2026/",
@@ -105,6 +102,11 @@
       "url": "https://www.espn.com/espn/betting/story/_/id/50107426/week-5-nfl-odds-props-best-bets-sunday-games",
       "title": "",
       "week": 5
+    },
+    {
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
+      "title": "Week 14 NFL Player Prop Odds & Picks: Lines & Best Bets",
+      "week": 14
     }
   ],
   "extractionFailures": []
