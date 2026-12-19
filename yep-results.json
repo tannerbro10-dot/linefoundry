@@ -1,6 +1,6 @@
 {
   "success": true,
-  "request_id": "01a28e2e-f925-78c2-900a-f23a308da744",
+  "request_id": "01a28f41-6a69-7400-a1a2-db806fb4f4a1",
   "query": "NFL player prop bets expert picks Week 4 2026",
   "type": "highlights",
   "language": "en",
@@ -265,13 +265,13 @@
       ]
     }
   ],
-  "response_time_ms": 319,
+  "response_time_ms": 301,
   "api_cost": {
     "cost": 0.001,
     "details": "Search API request"
   },
   "balance": {
-    "before": 4.983,
-    "after": 4.982
+    "before": 4.982,
+    "after": 4.981
   }
 }
