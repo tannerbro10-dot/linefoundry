@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-19T17:02:50.721Z",
+  "generatedAt": "2026-12-19T21:16:16.191Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -37,7 +37,7 @@
     {
       "url": "https://www.foxnews.com/outkick-betting/nfl-sunday-picks-best-bets-backup-quarterbacks-everywhere-lines-moved-too-far",
       "title": "NFL Sunday picks and best bets: Backup quarterbacks everywhere, and the lines that have moved too far | OutKick",
-      "week": 15
+      "week": 12
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-4-picks-best-bets-every-game-wills-wagers",
@@ -45,9 +45,19 @@
       "week": 4
     },
     {
+      "url": "https://betfanatics.com/sportsbook/nfl",
+      "title": "NFL Betting | Bet on NFL Online with Fanatics Sportsbook",
+      "week": null
+    },
+    {
       "url": "https://www.nbcsports.com/nfl/news/2026-nfl-week-4-early-odds-bills-favored-over-patriots-in-buffalo-rams-road-favorites-over-eagles",
       "title": "2026 NFL Week 4 early odds: Bills favored over Patriots in Buffalo, Rams road favorites over Eagles - NBC Sports",
       "week": 4
+    },
+    {
+      "url": "https://www.dimers.com/props",
+      "title": "Best Prop Bets Today & Player Props for All Sports",
+      "week": null
     },
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
@@ -85,28 +95,19 @@
       "week": 15
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
-      "title": "",
-      "week": null
-    },
-    {
       "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
       "title": "",
       "week": 3
     },
     {
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-13-2026/",
-      "title": "Week 13 NFL Player Props: Best Prop Bets & Predictions",
-      "week": 13
+      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
+      "title": "",
+      "week": null
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-11-best-bets-expert-picks-bucs-live-touchdown-underdogs",
       "title": "2026 NFL Week 11 Best Bets, Expert Picks: Bucs Are Live As Touchdown Underdogs | FOX Sports",
       "week": 11
-    },
-    {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/02/nfl-week-13-thursday-night-football-player-props-12-2-26-nfl-bets-player-props-and-predictions-the-propcast-ep-597/",
-      "week": 13
     }
   ],
   "extractionFailures": []
