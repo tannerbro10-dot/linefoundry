@@ -1,20 +1,14 @@
 {
   "success": true,
-  "generatedAt": "2026-12-18T23:42:06.087Z",
+  "generatedAt": "2026-12-19T05:09:51.660Z",
   "inputArticleCount": 20,
-  "includedArticleCount": 1,
-  "excludedArticleCount": 19,
+  "includedArticleCount": 0,
+  "excludedArticleCount": 20,
   "extractionFailureCount": 0,
   "propCount": 0,
   "publishedWeek3SignalCount": 0,
   "props": [],
-  "includedArticles": [
-    {
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-of-week-3-sunday-2026/",
-      "title": "Best NFL Player Props of Week 3: Sunday (2026) | BettingPros",
-      "week": 3
-    }
-  ],
+  "includedArticles": [],
   "excludedArticles": [
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50053878/week-4-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
@@ -61,6 +55,11 @@
       "week": 10
     },
     {
+      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-chargers-vs-buccaneers-week-13-2026/",
+      "title": "Best NFL Player Props & Picks: Chargers vs. Buccaneers (Week 13) | BettingPros",
+      "week": 13
+    },
+    {
       "url": "https://www.dimers.com/nfl/props",
       "title": "Best NFL Player Props Today & NFL Prop Bets",
       "week": 15
@@ -81,11 +80,6 @@
       "week": 10
     },
     {
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
-      "title": "Week 15 NFL Player Prop Odds & Picks: Lines & Best Bets",
-      "week": 15
-    },
-    {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
       "title": "2026 NFL Week 10 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Patriots, Steelers vs Bengals - NBC Sports",
       "week": 10
@@ -96,19 +90,24 @@
       "week": null
     },
     {
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
+      "title": "Week 15 NFL Player Prop Odds & Picks: Lines & Best Bets",
+      "week": 15
+    },
+    {
+      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
+      "title": "",
+      "week": 3
+    },
+    {
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-13-2026/",
+      "title": "Week 13 NFL Player Props: Best Prop Bets & Predictions",
+      "week": 13
+    },
+    {
       "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
       "title": "",
       "week": 14
-    },
-    {
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-11-best-bets-expert-picks-bucs-live-touchdown-underdogs",
-      "title": "2026 NFL Week 11 Best Bets, Expert Picks: Bucs Are Live As Touchdown Underdogs | FOX Sports",
-      "week": 11
-    },
-    {
-      "url": "https://sports.betmgm.com/en/blog/nfl/best-nfl-player-prop-bets-eagles-vs-seahawks-week-15-bm16/",
-      "title": "Best NFL Player Props for Eagles vs Seahawks: Week 15 | BetMGM Sports",
-      "week": 15
     }
   ],
   "extractionFailures": []
