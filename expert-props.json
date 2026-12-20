@@ -1,19 +1,41 @@
 {
   "success": true,
-  "generatedAt": "2026-12-20T20:03:51.054Z",
+  "generatedAt": "2026-12-20T23:33:37.537Z",
   "inputArticleCount": 20,
-  "includedArticleCount": 0,
-  "excludedArticleCount": 20,
+  "includedArticleCount": 1,
+  "excludedArticleCount": 19,
   "extractionFailureCount": 0,
-  "propCount": 0,
-  "publishedWeek3SignalCount": 0,
-  "props": [],
-  "includedArticles": [],
+  "propCount": 1,
+  "publishedWeek3SignalCount": 1,
+  "props": [
+    {
+      "player": "Travis Kelce receptions",
+      "market": "Receptions",
+      "side": "OVER",
+      "line": 4.5,
+      "week": 3,
+      "source": {
+        "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games"
+      }
+    }
+  ],
+  "includedArticles": [
+    {
+      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
+      "title": "NFL Week 3 betting guide: Analysis and top plays for Sunday's games - ESPN",
+      "week": 3
+    }
+  ],
   "excludedArticles": [
     {
       "url": "https://dknetwork.draftkings.com/2026/09/30/nfl-week-4-predictions-picks-best-bets-cheat-sheet-2/",
       "title": "NFL Week 4 Predictions & Picks: Best Bets Cheat Sheet",
       "week": 4
+    },
+    {
+      "url": "https://www.bettingpros.com/nfl/stats/",
+      "title": "NFL Player & Team Stats (2026) | BettingPros",
+      "week": null
     },
     {
       "url": "https://athlonsports.com/betting/best-player-prop-bets-new-england-patriots-buffalo-bills-2026-nfl-week4",
@@ -25,9 +47,9 @@
       "week": 4
     },
     {
-      "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
-      "title": "NFL Player Props: Week 1 Picks & Predictions (2026) - FantasyPros",
-      "week": 1
+      "url": "https://dknetwork.draftkings.com/2026/10/04/vikings-vs-dolphins-nfl-player-prop-bets-for-week-4/",
+      "title": "Vikings vs. Dolphins NFL Player Prop Bets for Week 4",
+      "week": 4
     },
     {
       "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
@@ -36,7 +58,7 @@
     },
     {
       "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
-      "title": "",
+      "title": "2026 NFL Power Rankings: How 32 teams stack up for Week 14 - ESPN",
       "week": 14
     },
     {
@@ -45,13 +67,18 @@
       "week": 15
     },
     {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "week": 13
+      "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
+      "title": "NFL Player Props: Week 1 Picks & Predictions (2026) - FantasyPros",
+      "week": 1
     },
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50298047/nfl-week-8-odds-betting-tips-bears-seahawks-preview",
-      "title": "",
+      "title": "NFL odds, best bets: Chicago Bears at Seattle Seahawks - ESPN",
       "week": 8
+    },
+    {
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
+      "week": 13
     },
     {
       "url": "https://www.sportsbettingdime.com/news/nfl/4-nfl-player-prop-trends-you-cant-ignore-in-week-14/",
@@ -64,9 +91,9 @@
       "week": 15
     },
     {
-      "url": "https://www.bettingpros.com/articles/nfl-anytime-td-scorers-picks-predictions-week-1-2026/",
-      "title": "NFL Anytime TD Scorers Picks & Predictions: Week 1 (2026) | BettingPros",
-      "week": 1
+      "url": "https://www.nbcsports.com/betting/nfl/news/rams-vs-bears-prediction-odds-picks-best-bets-player-props-for-nfl-divisional-round-game",
+      "title": "Rams vs. Bears prediction: Odds, picks, best bets, player props for NFL Divisional Round game - NBC Sports",
+      "week": 15
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds-special-player-props",
@@ -74,39 +101,24 @@
       "week": 15
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-      "title": "",
-      "week": 14
-    },
-    {
-      "url": "https://www.nbcsports.com/betting/college-football/news/2026-college-football-playoff-first-round-best-bets-odds-picks-indiana-vs-byu-miami-vs-texas-tech-more",
-      "title": "2026 College Football Playoff First Round Best Bets, Odds, Picks: Indiana vs BYU, Miami vs Texas Tech, More! - NBC Sports",
-      "week": null
-    },
-    {
-      "url": "https://www.espn.com/espn/betting/story/_/id/50107426/week-5-nfl-odds-props-best-bets-sunday-games",
-      "title": "",
-      "week": 5
-    },
-    {
-      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "",
-      "week": 3
-    },
-    {
       "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/reg/all/rushingyards/desc",
       "title": "2026 NFL rushing stats - Players | NFL.com",
       "week": null
     },
     {
-      "url": "https://www.nbcsports.com/betting/nfl/news/2026-super-bowl-lx-parlay-picks-bets-predictions-tips-and-a-patriots-team-parlay",
-      "title": "2026 Super Bowl LX Parlay: Picks, bets, predictions, tips and a Patriots&#x27; Team Parlay - NBC Sports",
-      "week": 15
+      "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines - ESPN",
+      "week": 14
     },
     {
-      "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-8-best-bets-picks-predictions-player-props-odds-lions-vs-vikings-chiefs-vs-broncos",
-      "title": "2026 NFL Week 8 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Vikings, Chiefs vs Broncos - NBC Sports",
-      "week": 8
+      "url": "https://www.espn.com/espn/betting/story/_/id/50107426/week-5-nfl-odds-props-best-bets-sunday-games",
+      "title": "Week 5 NFL best bets, analysis, game picks and props - ESPN",
+      "week": 5
+    },
+    {
+      "url": "https://vsin.com/nfl/nfl-player-prop-bets-for-week-10-from-adam-burke/",
+      "title": "Expert NFL Player Prop Bets for Week 10",
+      "week": 10
     }
   ],
   "extractionFailures": []
