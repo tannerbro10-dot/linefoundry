@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-21T05:38:06.624Z",
+  "generatedAt": "2026-12-21T15:16:12.281Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -30,18 +30,14 @@
       "week": 4
     },
     {
-      "url": "https://www.foxnews.com/outkick-betting/nfl-sunday-picks-best-bets-backup-quarterbacks-everywhere-lines-moved-too-far",
-      "title": "NFL Sunday picks and best bets: Backup quarterbacks everywhere, and the lines that have moved too far | OutKick",
-      "week": 15
-    },
-    {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-4-picks-best-bets-every-game-wills-wagers",
       "title": "2026 NFL Week 4 Picks: Best Bets For Every Game — Will&#x27;s Wagers | FOX Sports",
       "week": 4
     },
     {
-      "url": "https://athlonsports.com/betting/best-player-prop-bets-new-england-patriots-buffalo-bills-2026-nfl-week4",
-      "week": 4
+      "url": "https://www.foxnews.com/outkick-betting/nfl-sunday-picks-best-bets-backup-quarterbacks-everywhere-lines-moved-too-far",
+      "title": "NFL Sunday picks and best bets: Backup quarterbacks everywhere, and the lines that have moved too far | OutKick",
+      "week": 15
     },
     {
       "url": "https://www.nbcsports.com/nfl/news/2026-nfl-week-4-early-odds-bills-favored-over-patriots-in-buffalo-rams-road-favorites-over-eagles",
@@ -54,9 +50,9 @@
       "week": null
     },
     {
-      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "title": "",
-      "week": 10
+      "url": "https://www.dimers.com/nfl/predictions",
+      "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
+      "week": 15
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
@@ -67,6 +63,11 @@
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
       "title": "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears - NBC Sports",
       "week": 13
+    },
+    {
+      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "title": "",
+      "week": 10
     },
     {
       "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
@@ -98,14 +99,14 @@
       "week": 3
     },
     {
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-11-best-bets-expert-picks-bucs-live-touchdown-underdogs",
-      "title": "2026 NFL Week 11 Best Bets, Expert Picks: Bucs Are Live As Touchdown Underdogs | FOX Sports",
-      "week": 11
-    },
-    {
       "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/reg/all/rushingyards/desc",
       "title": "2026 NFL rushing stats - Players | NFL.com",
       "week": null
+    },
+    {
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-11-best-bets-expert-picks-bucs-live-touchdown-underdogs",
+      "title": "2026 NFL Week 11 Best Bets, Expert Picks: Bucs Are Live As Touchdown Underdogs | FOX Sports",
+      "week": 11
     }
   ],
   "extractionFailures": []
