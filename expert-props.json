@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-22T06:43:15.115Z",
+  "generatedAt": "2026-12-22T15:52:57.530Z",
   "inputArticleCount": 20,
   "includedArticleCount": 1,
   "excludedArticleCount": 19,
@@ -18,7 +18,7 @@
   "excludedArticles": [
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50053878/week-4-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "",
+      "title": "Week 4 NFL best bets, analysis, game picks and props - ESPN",
       "week": 4
     },
     {
@@ -48,7 +48,7 @@
     {
       "url": "https://www.dimers.com/nfl/predictions",
       "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
-      "week": 15
+      "week": 16
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
@@ -61,14 +61,19 @@
       "week": 1
     },
     {
-      "url": "https://www.dimers.com/nfl/best-bets",
-      "title": "NFL Best Bets Today & +EV Picks",
-      "week": 15
+      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
+      "title": "Best NFL PrizePicks Player Prop Bets Today (12/22/2026) | BettingPros",
+      "week": null
     },
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "title": "",
+      "title": "Week 10 NFL best bets, analysis, game picks and props - ESPN",
       "week": 10
+    },
+    {
+      "url": "https://www.dimers.com/nfl/best-bets",
+      "title": "NFL Best Bets Today & +EV Picks",
+      "week": 16
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
@@ -80,9 +85,9 @@
       "week": 13
     },
     {
-      "url": "https://www.dimers.com/nfl/props",
-      "title": "Best NFL Player Props Today & NFL Prop Bets",
-      "week": 15
+      "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
+      "title": "2026 NFL Week 10 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Patriots, Steelers vs Bengals - NBC Sports",
+      "week": 10
     },
     {
       "url": "https://www.bettingpros.com/ncaaf/picks/prop-bets/",
@@ -90,9 +95,9 @@
       "week": 15
     },
     {
-      "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
-      "title": "2026 NFL Week 10 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Patriots, Steelers vs Bengals - NBC Sports",
-      "week": 10
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
+      "title": "Week 15 NFL Player Prop Odds & Picks: Lines & Best Bets",
+      "week": 15
     },
     {
       "url": "https://www.sportsbettingdime.com/news/nfl/week-10-nfl-player-props-picks-best-bets-predictions-every-team/",
@@ -100,14 +105,9 @@
       "week": 10
     },
     {
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
-      "title": "Week 15 NFL Player Prop Odds & Picks: Lines & Best Bets",
-      "week": 15
-    },
-    {
-      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
-      "title": "",
-      "week": null
+      "url": "https://www.dimers.com/nfl/props",
+      "title": "Best NFL Player Props Today & NFL Prop Bets",
+      "week": 16
     }
   ],
   "extractionFailures": []
