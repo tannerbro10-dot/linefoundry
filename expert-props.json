@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-25T13:44:36.405Z",
+  "generatedAt": "2026-12-25T19:50:02.363Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -20,6 +20,11 @@
       "week": 4
     },
     {
+      "url": "https://www.espn.com/espn/betting/story/_/id/50028021/nfl-week-4-betting-odds-props-early-picks-predictions-first-bet",
+      "title": "",
+      "week": 4
+    },
+    {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-4-picks-best-bets-every-game-wills-wagers",
       "title": "2026 NFL Week 4 Picks: Best Bets For Every Game — Will&#x27;s Wagers | FOX Sports",
       "week": 4
@@ -27,17 +32,12 @@
     {
       "url": "https://www.foxnews.com/outkick-betting/nfl-sunday-picks-best-bets-backup-quarterbacks-everywhere-lines-moved-too-far",
       "title": "NFL Sunday picks and best bets: Backup quarterbacks everywhere, and the lines that have moved too far | OutKick",
-      "week": 16
+      "week": 12
     },
     {
       "url": "https://www.nbcsports.com/nfl/news/2026-nfl-week-4-early-odds-bills-favored-over-patriots-in-buffalo-rams-road-favorites-over-eagles",
       "title": "2026 NFL Week 4 early odds: Bills favored over Patriots in Buffalo, Rams road favorites over Eagles - NBC Sports",
       "week": 4
-    },
-    {
-      "url": "https://www.dimers.com/props",
-      "title": "Best Prop Bets Today & Player Props for All Sports",
-      "week": null
     },
     {
       "url": "https://www.dimers.com/nfl/predictions",
@@ -50,14 +50,19 @@
       "week": 16
     },
     {
-      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
-      "title": "Best NFL PrizePicks Player Prop Bets Today (12/25/2026) | BettingPros",
+      "url": "https://www.dimers.com/props",
+      "title": "Best Prop Bets Today & Player Props for All Sports",
       "week": null
     },
     {
       "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
       "title": "NFL Player Props: Week 1 Picks & Predictions (2026) - FantasyPros",
       "week": 1
+    },
+    {
+      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
+      "title": "Best NFL PrizePicks Player Prop Bets Today (12/25/2026) | BettingPros",
+      "week": null
     },
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
@@ -73,11 +78,6 @@
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
       "title": "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears - NBC Sports",
       "week": 13
-    },
-    {
-      "url": "https://www.bettingpros.com/ncaaf/picks/prop-bets/",
-      "title": "Week 15 Best College Football Player Prop Bets | BettingPros",
-      "week": 15
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
@@ -99,13 +99,13 @@
       "week": 10
     },
     {
-      "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/reg/all/rushingyards/desc",
-      "title": "2026 NFL rushing stats - Players | NFL.com",
-      "week": null
+      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
+      "title": "",
+      "week": 3
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
-      "title": "",
+      "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/reg/all/rushingyards/desc",
+      "title": "2026 NFL rushing stats - Players | NFL.com",
       "week": null
     }
   ],
