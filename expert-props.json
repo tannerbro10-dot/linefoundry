@@ -1,35 +1,18 @@
 {
   "success": true,
-  "generatedAt": "2026-12-25T05:58:34.196Z",
+  "generatedAt": "2026-12-25T13:44:36.405Z",
   "inputArticleCount": 20,
-  "includedArticleCount": 1,
-  "excludedArticleCount": 19,
+  "includedArticleCount": 0,
+  "excludedArticleCount": 20,
   "extractionFailureCount": 0,
-  "propCount": 1,
-  "publishedWeek3SignalCount": 1,
-  "props": [
-    {
-      "player": "Travis Kelce receptions",
-      "market": "Receptions",
-      "side": "OVER",
-      "line": 4.5,
-      "week": 3,
-      "source": {
-        "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games"
-      }
-    }
-  ],
-  "includedArticles": [
-    {
-      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "NFL Week 3 betting guide: Analysis and top plays for Sunday's games - ESPN",
-      "week": 3
-    }
-  ],
+  "propCount": 0,
+  "publishedWeek3SignalCount": 0,
+  "props": [],
+  "includedArticles": [],
   "excludedArticles": [
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50053878/week-4-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "Week 4 NFL best bets, analysis, game picks and props - ESPN",
+      "title": "",
       "week": 4
     },
     {
@@ -52,18 +35,13 @@
       "week": 4
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
-      "title": "2026 NFL Power Rankings: How 32 teams stack up for Week 16 - ESPN",
-      "week": 16
+      "url": "https://www.dimers.com/props",
+      "title": "Best Prop Bets Today & Player Props for All Sports",
+      "week": null
     },
     {
       "url": "https://www.dimers.com/nfl/predictions",
       "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
-      "week": 16
-    },
-    {
-      "url": "https://www.dimers.com/props",
-      "title": "Best Prop Bets Today & Player Props for All Sports",
       "week": 16
     },
     {
@@ -82,14 +60,14 @@
       "week": 1
     },
     {
+      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "title": "",
+      "week": 10
+    },
+    {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
       "title": "2026 NFL Odds Week 4: Lines, Spreads, Results For All 16 Games | FOX Sports",
       "week": 4
-    },
-    {
-      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "title": "Week 10 NFL best bets, analysis, game picks and props - ESPN",
-      "week": 10
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
@@ -107,18 +85,27 @@
       "week": 10
     },
     {
-      "url": "https://www.sportsbettingdime.com/news/nfl/week-10-nfl-player-props-picks-best-bets-predictions-every-team/",
-      "title": "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team",
-      "week": 10
-    },
-    {
       "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
       "title": "Week 16 NFL Player Prop Odds & Picks: Lines & Best Bets",
       "week": 16
     },
     {
+      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
+      "week": 13
+    },
+    {
+      "url": "https://www.sportsbettingdime.com/news/nfl/week-10-nfl-player-props-picks-best-bets-predictions-every-team/",
+      "title": "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team",
+      "week": 10
+    },
+    {
       "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/reg/all/rushingyards/desc",
       "title": "2026 NFL rushing stats - Players | NFL.com",
+      "week": null
+    },
+    {
+      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
+      "title": "",
       "week": null
     }
   ],
