@@ -1,6 +1,6 @@
 {
   "success": true,
-  "request_id": "01a2b26f-8a09-7301-8593-5fd749510683",
+  "request_id": "01a2b3b1-4ca5-7970-8ff3-3b4bd149ba4a",
   "query": "NFL player prop bets expert picks Week 4 2026",
   "type": "highlights",
   "language": "en",
@@ -98,19 +98,6 @@
       ]
     },
     {
-      "url": "https://www.dimers.com/nfl/predictions",
-      "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
-      "description": "Free NFL computer picks for every game this week. See win probabilities, picks against the spread, straight-up picks, over/unders, and projected final scores.",
-      "published_date": "2026-07-23",
-      "domain": "dimers.com",
-      "content_type": "Landing_Page",
-      "highlights": [
-        "NFL Predictions Free NFL predictions for moneyline, spread, and over/under bets. Click into each matchup for win probabilities, projected scores, and NFL computer picks for today's games and this week's full slate. Odds shown from bet365 You're currently viewing bet365 odds. Dimers Pro shows the best available odds across supported sportsbooks and prediction markets. Find the bets worth making Uncover where the data and the odds disagree, so you can spot the value and catch the best price before you bet. Unlimited betting picks and predictions Unlimited player projections and props Exclusive betting signals and insights AI betting assistant Full access on web and mobile app Featured offers Swipe across to view more offers FEATURED Bet $10 Get $200 in Bonus Bets Win or Lose T&Cs apply. Trade $25, Get $55 when you register with code \"DIMERS\" Deposit $10, Earn up to $70",
-        "These are our top three moneyline predictions for the week: Bengals 74.9% win probability @ Colts (1:30pm ET, Saturday) Vikings 72.4% win probability vs. Commanders (5:00pm ET, Saturday) Lions 72.1% win probability vs. Giants (5:15pm ET, Monday) See the full slate above for predictions on every NFL game this week. NFL computer picks and win probabilities Dimers gives NFL bettors a system instead of a hunch. Our NFL computer picks use machine learning and predictive modeling to assess every matchup, from Week 1 to the Super Bowl. We model the moneyline, spread, and over/under of each matchup on the weekly NFL slate. Each market gets a clear probability, giving you an evidence-based starting point for making quality NFL picks. Click \"See Matchup\" for the full breakdown of each NFL game this week. NFL predictions for today's and tonight's games",
-        "New DraftKings Customers: Bet $5+ Get $150 in Bonus Bets (Paid Over 14 Days) New DraftKings Predictions Customers: Spend $5, Get $150 in Bonuses or Crown Cash (Paid Over 14 Days) Sign Up Bet $5 Get $500 in No Sweats Bets Get $100 in Bonus When You Trade $1 for 5 Days $1,000 First Bet Reset Paid in Bonus Bets! NEW PLAYERS Bet $5, Get $150 in Bonus Bets Guaranteed (Paid over 15 days) T&Cs apply. LIMITED-TIME Bet $10 Get $150 in Bonus Bets if you Win your First Bet T&Cs apply. Top NFL predictions & picks for this week's games [12/25] For Week 16 of NFL action, the Bengals lead all win probabilities, the Bengals are the more likely winners, with a 74.9% chance of beating the Colts at Lucas Oil Stadium. The Vikings and Lions also rank among this week's leading moneyline favorites."
-      ]
-    },
-    {
       "url": "https://www.dimers.com/nfl/best-bets",
       "title": "NFL Best Bets Today & +EV Picks",
       "description": "NFL best bets today, ranked by value against sportsbook odds and prediction market prices. See the +EV edge and win probability behind every pick, updated daily.",
@@ -121,6 +108,19 @@
         "Jets ML (71.0% probability, 2.9% edge) Texans ML (67.3% probability, 9.2% edge) Texans -2.5 (65.4% probability, 10.7% edge) See the full slate above for all of this week's best NFL bets. Best bets for Thursday, Sunday, and Monday Night Football The NFL's standalone night games get the same treatment as the Sunday afternoon slate. Any Thursday Night Football, Sunday Night Football, or Monday Night Football matchup with a bet clearing our +EV threshold appears on the board above, along with the edge percentage and our model's win probability. Because these games are standalone matchups, their prices can move as kickoff approaches. If you're betting one of the night games, it's worth checking the board close to kickoff rather than relying on a number from earlier in the week. Today's best NFL bets: +EV NFL betting markets Anybody can make a bet.",
         "NFL Predictions: Daily NFL probabilities and picks for every game all season long. NFL Prop Bets: Best daily NFL player props powered by projections and matchup data. NFL Player Projections: Full NFL player stats projections for picking your own props. NFL Parlays: Generate automatic NFL parlays with high-upside multi-legs. NFL Odds: Compare all NFL lines from major sportsbooks with instant odds shopping. NFL Trends: Track NFL player hot and cold streaks to help with prop betting. NFL Futures: Probabilities and odds for long-term NFL outright bets. NFL News: Daily NFL match previews and exclusive picks from our experts. Responsible gambling Smart QBs know when to take a knee, and disciplined bettors don't chase losses. +EV betting is a disciplined approach, and part of that discipline is setting guardrails before you bet. Set deposit and wager limits, and know the risks going in. If you or someone you know has a gambling problem, our responsible gambling resources are here to support you.",
         "What are the best NFL bets today? Today's best NFL bets are the positive expected value (+EV) wagers where our projected probability sits meaningfully above what the sportsbook price implies. Everything currently clearing that bar (across moneylines, spreads, and totals) is listed in the Best Bets table above. Are Dimers NFL Best Bets free? Three NFL Best Bets are free to everyone, every day. Dimers Pro opens the full board: the rest of the +EV opportunities, plus edge ratings, confidence indicators, and advanced filtering tools. What are the best NFL bets this weekend? This weekend's best NFL bets are whichever wagers are currently meeting the Dimers value threshold. Since lines move and team news breaks right up to kickoff, it's worth checking the Best Bets board again closer to game day rather than relying on an early-week look. What are the best NFL bets for tonight's game? Any standalone night game with a bet clearing our +EV threshold sits on the board above."
+      ]
+    },
+    {
+      "url": "https://www.dimers.com/nfl/predictions",
+      "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
+      "description": "Free NFL computer picks for every game this week. See win probabilities, picks against the spread, straight-up picks, over/unders, and projected final scores.",
+      "published_date": "2026-07-23",
+      "domain": "dimers.com",
+      "content_type": "Landing_Page",
+      "highlights": [
+        "NFL Predictions Free NFL predictions for moneyline, spread, and over/under bets. Click into each matchup for win probabilities, projected scores, and NFL computer picks for today's games and this week's full slate. Odds shown from bet365 You're currently viewing bet365 odds. Dimers Pro shows the best available odds across supported sportsbooks and prediction markets. Find the bets worth making Uncover where the data and the odds disagree, so you can spot the value and catch the best price before you bet. Unlimited betting picks and predictions Unlimited player projections and props Exclusive betting signals and insights AI betting assistant Full access on web and mobile app Featured offers Swipe across to view more offers FEATURED Bet $10 Get $200 in Bonus Bets Win or Lose T&Cs apply. Trade $25, Get $55 when you register with code \"DIMERS\" Deposit $10, Earn up to $70",
+        "These are our top three moneyline predictions for the week: Bengals 78.1% win probability @ Colts (1:30pm ET, Saturday) Vikings 72.4% win probability vs. Commanders (5:00pm ET, Saturday) Lions 72.1% win probability vs. Giants (5:15pm ET, Monday) See the full slate above for predictions on every NFL game this week. NFL computer picks and win probabilities Dimers gives NFL bettors a system instead of a hunch. Our NFL computer picks use machine learning and predictive modeling to assess every matchup, from Week 1 to the Super Bowl. We model the moneyline, spread, and over/under of each matchup on the weekly NFL slate. Each market gets a clear probability, giving you an evidence-based starting point for making quality NFL picks. Click \"See Matchup\" for the full breakdown of each NFL game this week. NFL predictions for today's and tonight's games",
+        "New DraftKings Customers: Bet $5+ Get $150 in Bonus Bets (Paid Over 14 Days) New DraftKings Predictions Customers: Spend $5, Get $150 in Bonuses or Crown Cash (Paid Over 14 Days) Sign Up Bet $5 Get $500 in No Sweats Bets Get $100 in Bonus When You Trade $1 for 5 Days $1,000 First Bet Reset Paid in Bonus Bets! NEW PLAYERS Bet $5, Get $150 in Bonus Bets Guaranteed (Paid over 15 days) T&Cs apply. LIMITED-TIME Bet $10 Get $150 in Bonus Bets if you Win your First Bet T&Cs apply. Top NFL predictions & picks for this week's games [12/26] For Week 16 of NFL action, the Bengals lead all win probabilities, the Bengals are the more likely winners, with a 78.1% chance of beating the Colts at Lucas Oil Stadium. The Vikings and Lions also rank among this week's leading moneyline favorites."
       ]
     },
     {
@@ -137,19 +137,6 @@
       ]
     },
     {
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
-      "title": "2026 NFL Odds Week 4: Lines, Spreads, Results For All 16 Games",
-      "description": "Check out the odds for every NFL Week 4 contest.",
-      "published_date": "2026-09-27",
-      "domain": "foxsports.com",
-      "content_type": "Article",
-      "highlights": [
-        "2026 NFL Odds Week 4: Lines, Spreads, Results For All 16 Games Week 4 is nearly over. Here are the lines and results for every Week 4 matchup at bet365 Sportsbook. This page may contain affiliate links to legal sports betting partners. If you sign up or place a wager, FOX Sports may be compensated. Read more about Sports Betting on FOX Sports. National Football League Thursday, Oct. 1 Spread: Steelers -2.5 (CLE covers) O/U: 37.5 (Over hits) National Football League Sunday, Oct. 4 Spread: Colts -4.5 (IND covers) O/U: 47.5 (Under hits)",
-        "Spread: 49ers -2.5 (SF covers) O/U: 48.5 (Under hits) Spread: Chiefs -4.5 (LV covers) O/U: 47.5 (Over hits) Spread: Seahawks -7 (Push) O/U: 42.5 (Over hits) Spread: Lions -3.5 (CAR covers) O/U: 51.5 (Over hits) National Football League Monday, Oct. 5 Spread: Saints -1.5 Moneyline: Saints -130, Falcons +110 O/U: 47.5",
-        "Spread: Cardinals -2.5 (NYG covers) O/U: 44.5 (Over hits) Spread: Texans -2.5 (DAL covers) O/U: 48.5 (Over hits) Spread: Packers -3 (Push) O/U: 38.5 (Under hits) Spread: Bengals -2.5 (JAX covers) O/U: 51.5 (Under hits) Spread: Rams -3.5 (LAR covers) O/U: 42.5 (Over hits) Spread: Bills -7 (NE covers) O/U: 49.5 (Over hits) Spread: Bears -3.5 (CHI covers) O/U: 43.5 (Under hits) Spread: Ravens -11.5 (TEN covers) O/U: 42.5 (Under hits) Spread: Vikings -9.5 (MIA covers) O/U: 38.5 (Under hits)"
-      ]
-    },
-    {
       "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
       "title": "Best NFL PrizePicks Player Prop Bets Today (12/20/2026) | BettingPros",
       "description": "Find the best +EV fantasy & pickem prop bets for today using our PrizePicks Optimizer. Compare sportsbook odds, prediction markets, win probabilities, expected value percentages, and BettingPros projections to build optimized PrizePicks slips to help you profit long term.",
@@ -160,19 +147,6 @@
         "Today's Best NFL Prop Bets PP Odds L5 Over % L10 Over % We couldn't load the board. Check your connection and try again. No picks selected Select picks from the table to build and optimize your PrizePicks lineup. How PrizePicks Optimizer Works Watch the walkthrough Watch this walkthrough of the PrizePicks Optimizer and how the tool works. If you'd rather watch than read, start with this PrizePicks Optimizer tutorial. What is the PrizePicks Optimizer? PrizePicks hides the odds inside payout multipliers.",
         "On a Power Play every pick must hit, so favor picks where our projection clears the line comfortably and recent form agrees; on a Flex Play you can absorb a miss, so a little more variance is acceptable in exchange for upside. Avoid loading a slip with correlated props from the same game — one quiet night can take down several legs at once. Spread picks across games and sports, and use the expected-value column to break ties between picks with similar win probabilities.",
         "Demons, goblins, and juiced lines are stripped out, so you're only looking at clean, unadjusted numbers. Build from the green, even when a red prop is a player you love. Win rate is the wrong scoreboard Treat each leg as its own bet. If every leg is +EV, the slip is +EV. You can cash 42% of your slips and finish ahead if the prices are right, or win more than half and still lose money paying juiced odds. The Optimizer won't make every slip a winner, but it puts you on the side of the math that can actually be beaten over time with volume. Same effort either way. Only one of those versions wins over time. What makes a good prop pick? The best PrizePicks slips pair a clear projection edge with a realistic win rate."
-      ]
-    },
-    {
-      "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
-      "title": "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears",
-      "description": "NBC Sports’ Vaughn Dalzell breaks down his best bets in the NFL for Week 13!",
-      "published_date": "2026-12-06",
-      "domain": "nbcsports.com",
-      "content_type": "Article",
-      "highlights": [
-        "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears Week 12 was good to me going 10-5 +5.23 units, giving plenty to be thankful for on a fun five-day NFL Week that stretched from Wednesday to Monday! While we have less football this weekend, it’s another day to make another dollar. Here are my five best bets for the Sunday slate in Week 13. Good luck! Packers (-6) at Saints: O/U 43.5 Spencer Rattler is under center for the Saints, and that’s exactly what the Packers need. Jonathan Gannon and Green Bay’s defense dominated Weeks 4 to 8 (14.6 PPG), but in the last three games, the Packers have slipped to allowing 27.6 PPG.",
-        "McCarthy went way under his 30.5 pass attempts prop last week (22), and also went under his rushing yards prop for the first time all season (4-1 to the Over). I’d expect a heavy dose of McCarthy dropping back. I like the Over 31.5 pass attempts, and lean the Over on his 14.5 rushing yards. Pick: J.J. McCarthy Over 31.5 Pass Attempts (1 unit) Jaguars at Bears (-3): O/U 42.5 On the road this season, Jacksonville scored 13 at Denver, 22 at Cincinnati, 18 at New York, and 19 on a neutral field with Philadelphia. Then there are the two explosive outings at Baltimore (33) and Tennessee (40), but those are two of the worst defenses in the NFL. Mix in Parker Washington and Bhayshul Tuten being out, plus the weather, and I have my doubts about this Jaguars offense here. There is a 100 percent chance of rain for the game and 1-2 inches expected throughout the day, and potential heavy winds over 20 mph.",
-        "McCarthy Over 31.5 Pass Attempts (-112) 1 unit: Jaguars Team Total Under 20.5 (-135) 1 unit: Broncos 1H -9.5 (-120) 1 unit: Texans ML (-126) Please bet responsibly. If you or someone you know has a gambling problem, call the National Gambling Helpline at 1-800-522-4700. Follow our experts on socials to keep up with all the latest content from the staff: Jay Croucher (@croucherJD) Drew Dinsick (@whale_capper) Vaughn Dalzell (@VmoneySports) Trysta Krick (@Trysta_Krick)"
       ]
     },
     {
@@ -189,6 +163,45 @@
       ]
     },
     {
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
+      "title": "2026 NFL Odds Week 4: Lines, Spreads, Results For All 16 Games",
+      "description": "Check out the odds for every NFL Week 4 contest.",
+      "published_date": "2026-09-27",
+      "domain": "foxsports.com",
+      "content_type": "Article",
+      "highlights": [
+        "2026 NFL Odds Week 4: Lines, Spreads, Results For All 16 Games Week 4 is nearly over. Here are the lines and results for every Week 4 matchup at bet365 Sportsbook. This page may contain affiliate links to legal sports betting partners. If you sign up or place a wager, FOX Sports may be compensated. Read more about Sports Betting on FOX Sports. National Football League Thursday, Oct. 1 Spread: Steelers -2.5 (CLE covers) O/U: 37.5 (Over hits) National Football League Sunday, Oct. 4 Spread: Colts -4.5 (IND covers) O/U: 47.5 (Under hits)",
+        "Spread: 49ers -2.5 (SF covers) O/U: 48.5 (Under hits) Spread: Chiefs -4.5 (LV covers) O/U: 47.5 (Over hits) Spread: Seahawks -7 (Push) O/U: 42.5 (Over hits) Spread: Lions -3.5 (CAR covers) O/U: 51.5 (Over hits) National Football League Monday, Oct. 5 Spread: Saints -1.5 Moneyline: Saints -130, Falcons +110 O/U: 47.5",
+        "Spread: Cardinals -2.5 (NYG covers) O/U: 44.5 (Over hits) Spread: Texans -2.5 (DAL covers) O/U: 48.5 (Over hits) Spread: Packers -3 (Push) O/U: 38.5 (Under hits) Spread: Bengals -2.5 (JAX covers) O/U: 51.5 (Under hits) Spread: Rams -3.5 (LAR covers) O/U: 42.5 (Over hits) Spread: Bills -7 (NE covers) O/U: 49.5 (Over hits) Spread: Bears -3.5 (CHI covers) O/U: 43.5 (Under hits) Spread: Ravens -11.5 (TEN covers) O/U: 42.5 (Under hits) Spread: Vikings -9.5 (MIA covers) O/U: 38.5 (Under hits)"
+      ]
+    },
+    {
+      "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
+      "title": "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears",
+      "description": "NBC Sports’ Vaughn Dalzell breaks down his best bets in the NFL for Week 13!",
+      "published_date": "2026-12-06",
+      "domain": "nbcsports.com",
+      "content_type": "Article",
+      "highlights": [
+        "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears Week 12 was good to me going 10-5 +5.23 units, giving plenty to be thankful for on a fun five-day NFL Week that stretched from Wednesday to Monday! While we have less football this weekend, it’s another day to make another dollar. Here are my five best bets for the Sunday slate in Week 13. Good luck! Packers (-6) at Saints: O/U 43.5 Spencer Rattler is under center for the Saints, and that’s exactly what the Packers need. Jonathan Gannon and Green Bay’s defense dominated Weeks 4 to 8 (14.6 PPG), but in the last three games, the Packers have slipped to allowing 27.6 PPG.",
+        "McCarthy went way under his 30.5 pass attempts prop last week (22), and also went under his rushing yards prop for the first time all season (4-1 to the Over). I’d expect a heavy dose of McCarthy dropping back. I like the Over 31.5 pass attempts, and lean the Over on his 14.5 rushing yards. Pick: J.J. McCarthy Over 31.5 Pass Attempts (1 unit) Jaguars at Bears (-3): O/U 42.5 On the road this season, Jacksonville scored 13 at Denver, 22 at Cincinnati, 18 at New York, and 19 on a neutral field with Philadelphia. Then there are the two explosive outings at Baltimore (33) and Tennessee (40), but those are two of the worst defenses in the NFL. Mix in Parker Washington and Bhayshul Tuten being out, plus the weather, and I have my doubts about this Jaguars offense here. There is a 100 percent chance of rain for the game and 1-2 inches expected throughout the day, and potential heavy winds over 20 mph.",
+        "McCarthy Over 31.5 Pass Attempts (-112) 1 unit: Jaguars Team Total Under 20.5 (-135) 1 unit: Broncos 1H -9.5 (-120) 1 unit: Texans ML (-126) Please bet responsibly. If you or someone you know has a gambling problem, call the National Gambling Helpline at 1-800-522-4700. Follow our experts on socials to keep up with all the latest content from the staff: Jay Croucher (@croucherJD) Drew Dinsick (@whale_capper) Vaughn Dalzell (@VmoneySports) Trysta Krick (@Trysta_Krick)"
+      ]
+    },
+    {
+      "url": "https://www.foxnews.com/outkick-betting/updated-super-bowl-odds-entering-week-16-best-bets-three-weeks-left-nfl-regular-season",
+      "title": "Updated Super Bowl odds entering Week 16: Our best bets with three weeks left in the NFL regular season",
+      "description": "Updated Super Bowl odds entering NFL Week 16: 49ers favored at +240, Patriots surge after beating the Chiefs, plus our best bets and fades.",
+      "published_date": "2026-12-23",
+      "domain": "foxnews.com",
+      "content_type": "Article",
+      "highlights": [
+        "Patriots (+6500 → +4000): This was the move of the week. New England went into Arrowhead as a 10.5-point underdog with Tommy DeVito at quarterback and beat the Chiefs, the franchise's first regular-season win in Kansas City since 2004. The Patriots are now the first team with three combined regular-season wins over Josh Allen and Patrick Mahomes in a single season, and their playoff chances have jumped to 81%. New England Patriots tight end Hunter Henry (85) celebrates with teammates after scoring a touchdown during the second half of an NFL game against the Kansas City Chiefs in Kansas City, Mo., Monday, Dec. 21, 2026. (AP Photo/Charlie Riedel) Bengals (+1050 → +1400): Cincinnati went to Carolina and got run over, 45-20. A defense that gives up 45 in December doesn't inspire much confidence in January. Jaguars (+1000 → +850): Jacksonville won a 16-10 slugfest in Houston and is now tied with Chicago for the third-shortest odds.",
+        "They lost a tough one in Buffalo, and now you can get them at a better price. The Bears are 11-3, Caleb Williams has made the leap and they have one of the most complete teams in the NFC. The loss in Buffalo didn't change who they are. It just made them cheaper. Chicago Bears quarterback Caleb Williams rushes for a touchdown as Buffalo Bills' Cole Bishop and Te'cory Couch look on during the first half of an NFL game in Orchard Park, N.Y., Saturday, Dec. 19, 2026. (AP Photo/Jeffrey T. Barnes) Value: Broncos (+1400) Denver is 6-0 straight up at home this season and has covered all six. The Broncos lost a 31-30 shootout in Las Vegas last week, which bumped their price up. They get the Bills at home on Christmas, and a win there changes the AFC picture overnight. A team that hasn't lost at altitude, priced at 14-1, is the best value on this board. Long Shot: Patriots (+4000)",
+        "Brock Purdy is playing at an MVP level, Christian McCaffrey is the most dangerous back in the league, and the 49ers have the best roster in the NFC. But +240 is a short price for a single-elimination tournament. The 49ers would need to win three or four straight playoff games against the best teams in the league, and nobody is that safe in January. If you didn't get them earlier in the season, this isn't the number to chase. Buy: Bills (+475) Buffalo is the only other team below +800, and the Bills are the best value among the favorites. They're 12-2 and just beat Chicago in a game between 11-2 teams, coming back with 17 fourth-quarter points. Josh Allen gives them a chance in any playoff game, and they're 5-2 against the spread on the road. At about half the 49ers' implied chance, the Bills have a clear path through an AFC that's thinning out quickly. Buy: Bears (+850) We called Chicago the best favorite on the board at +750 earlier this month."
+      ]
+    },
+    {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
       "title": "2026 NFL Week 10 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Patriots, Steelers vs Bengals",
       "description": "NBC Sports’ Vaughn Dalzell breaks down his best bets in the NFL for Week 10!",
@@ -202,16 +215,16 @@
       ]
     },
     {
-      "url": "https://www.sportsbettingdime.com/news/nfl/week-10-nfl-player-props-picks-best-bets-predictions-every-team/",
-      "title": "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team",
-      "description": "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team on Sunday, November 15, 2026 in the 2026 NFL regular season.",
-      "published_date": "2026-11-15",
-      "domain": "sportsbettingdime.com",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
+      "title": "2026-27 NFL Week 16 Picks: Best Bets For Every Game — Will's Wagers",
+      "description": "Will Hill delivers his best bet for EVERY NFL Week 16 game, including the holiday slate. Dive in.",
+      "published_date": "2026-12-24",
+      "domain": "foxsports.com",
       "content_type": "Article",
       "highlights": [
-        "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team Week 10 in the 2026 NFL regular season has several attractive NFL player props to look at Some standout NFL player props include Derrick Henry, Fernando Mendoza and Travis Kelce Check out my Week 10 Player Props below for Sunday, November 15 The NFL Week 10 schedule still holds another 13 games and a full slate of player props to consider. This guide highlights one player-prop pick for each team, from receptions and passing touchdowns to field goals and anytime scorers. Below, you’ll find the complete picks table, three high-confidence selections, and matchup-by-matchup analysis to help compare the options. Check current odds and player availability before placing a wager. Best Week 10 NFL Player-Prop Picks & Predictions Team Opponent Best Player Prop Pick Arizona Cardinals LA Carson Beck Over 0.5 INTs (-189) Falcons KC Jahan Dotson Over 1.5 Receptions (-200) Ravens LAC Derrick Henry Under 1.5 Receptions (-208)",
-        "Los Angeles Rams ARI Cj Daniels Under 1.5 Receptions (-200) Miami Dolphins IND Kyle McCord Over 0.5 Passing TDs (-189) Vikings GB Jordan Mason Under 0.5 Receptions (-222) Patriots DET Eli Raridon Under 2.5 Receptions (-183) New Orleans Saints CAR Noah Fant Over 0.5 Receptions (-241) New York Jets BUF Geno Smith Under 1.5 Passing TDs (-222) Steelers CIN Chris Boswell Under 2.5 Extra Points (-189) 49ers DAL Kyle Juszczyk Under 0.5 Receptions (-227) Seahawks LV Tory Horton Over 0.5 Receptions (-213) Tennessee Titans JAX Cameron Ward Over 0.5 Passing TDs (-227) Odds in table from BetMGM on Nov 14 and are subject to change. Claim the BetMGM bonus code before wagering on Week 10. Top 3 High-Confidence Prop Highlights",
-        "Defensive schemes project to confuse Carson Beck, resulting in heavily juiced odds for him to throw an interception. The Rams should secure an early advantage and lean on the ground game. Fading Cj Daniels’ receptions represents a secure play within a run-heavy game script. Seahawks @ Raiders Prop Picks Seahawks: Tory Horton – Over 0.5 Receptions (-213) Raiders: Fernando Mendoza – Over 0.5 Passing TDs (-238) Seattle holds a 73.1% win probability as heavy road favorites. Tory Horton is confidently backed to catch at least one pass, operating as a reliable valve in an efficient aerial assault. Las Vegas projects to play from behind, relying heavily on Fernando Mendoza’s pocket presence. Backing Mendoza to throw at least one touchdown serves as a strongly correlated game-script play. 49ers @ Cowboys Prop Picks Cowboys: Dak Prescott – Over 1.5 Passing TDs (-182) 49ers: Kyle Juszczyk – Under 0.5 Receptions (-227)"
+        "2026-27 NFL Week 16 Picks: Best Bets For Every Game — Will's Wagers It's Christmas week in the NFL, and the league has a full holiday menu, with games on Christmas Eve, a Christmas Day tripleheader and a Saturday doubleheader before Sunday's slate. Here's where I'm putting my money this week. Tank Bigsby and AJ Dillon appear to be the only running backs who will be active Thursday night for the Eagles. Bigsby just recently returned from injured reserve and has seen limited action. Dillon's rushing prop is listed at 15.5 as he faces a vulnerable Texans run defense. I like his Over. Will Hill Hill's Pick: AJ Dillon Over 15.5 rushing yards The Packers struggle to run the ball, and now they face a Bears secondary that's dealing with a cluster of injuries. I expect Jordan Love to throw the ball early and often against the banged-up Bears. Will Hill Hill's Pick: Jordan Love Over 268.5 passing yards",
+        "This game is indoors, which is good news for the Bengals, who have had to play many of their recent games in the rain. Will Hill Hill's Pick: Bengals Over 30.5 Vikings wide receiver Justin Jefferson has averaged 13 targets per game since the team acquired Kirk Cousins in November. Against a shaky Commanders secondary, I like Jefferson to have a big night. Will Hill Hill's Pick: Justin Jefferson Over 78.5 receiving yards Jets tight end Mason Taylor has posted 50, 54 and 57 receiving yards over his last three games. I expect quarterback Geno Smith to feed the hot hand and keep looking for Taylor in the passing game. Will Hill Hill's Pick: Mason Taylor Over 21.5 receiving yards This feels similar to a month ago, when much of the lead-up to the Steelers' game against the Broncos revolved around head coach Mike McCarthy and the controversy surrounding his performance. The Steelers responded then and won 27-5. I like them getting three points against a Panthers team that just clinched the division and could be a little flat after a big win over the Bengals.",
+        "As I've mentioned before, I have a strict rule: I refuse to lay points in a game between two NFC South teams. Will Hill Hill's Pick: Falcons +3 The Raiders have played fairly well with rookie quarterback Fernando Mendoza, but they have only one win to show for it in the handful of games he's started. I expect that to change Sunday. I like the improving Raiders to win. Will Hill Hill's Pick: Raiders -3 Chiefs quarterback Patrick Mahomes has reportedly been playing through knee and hamstring injuries in recent weeks. I'm not sure how willing he'll be to run in this one. Will Hill Hill's Pick: Patrick Mahomes Under 11.5 rushing yards The Cowboys are pretty straightforward: They're elite on offense and dreadful on defense. Expecting plenty of points in a Cowboys game is usually a prediction that pays off. Will Hill Hill's Pick: Over 54.5 Like the Cowboys, the Lions have been a good Over team in recent years, with a great offense and a subpar defense."
       ]
     },
     {
@@ -241,37 +254,26 @@
       ]
     },
     {
-      "url": "https://www.dimers.com/nfl/props",
-      "title": "Best NFL Player Props Today & NFL Prop Bets",
-      "description": "The best NFL player props today, ranked by the gap between our projections and sportsbook prices. See the edge and probability behind every prop, updated through the week.",
-      "published_date": "2026-07-23",
-      "domain": "dimers.com",
-      "content_type": "Landing_Page",
-      "highlights": [
-        "Difference between our projected probability and the implied probability of the odds. Caution Find the bets worth making Uncover where the data and the odds disagree, so you can spot the value and catch the best price before you bet. Unlimited betting picks and predictions Unlimited player projections and props Exclusive betting signals and insights AI betting assistant Full access on web and mobile app Best NFL player props this week [12/22] For NFL Week 16, Chris Brooks under 2.5 receptions is our top player prop, followed by Colby Parkinson under 33.5 receiving yards and Colby Parkinson under 3.5 receptions. By probability, these are our top three NFL player props for the week: Chris Brooks under 2.5 receptions: 86.8% probability, 22.5% edge, in Packers vs. Bears Colby Parkinson under 33.5 receiving yards: 76.5% probability, 23% edge, in Rams vs. Seahawks",
-        "NFL Odds: Compare all NFL lines from major sportsbooks with instant odds shopping. NFL Trends: Track NFL player hot and cold streaks to help with prop betting. NFL Futures: Probabilities and odds for long-term NFL outright bets. NFL News: Daily NFL match previews and exclusive picks from our experts. Get unlimited access to all our betting tools by joining Dimers Pro. Responsible gambling Elite coaches know when to punt, and disciplined bettors know when to walk away. Props are a high-variance market, which makes limits set in advance more useful here than almost anywhere else on the board. Set deposit and wager limits, and know the risks going in. If you or someone close to you is facing gambling challenges, our responsible gambling resources can help. Your Questions Answered What are the best NFL player props today? Today's best NFL player props are the ones where our projected probability sits meaningfully above what the sportsbook price implies.",
-        "Everything currently clearing that bar appears on the board above, across passing, rushing, receiving, and touchdown markets, with the edge and probability shown for each. What are the best NFL player props for Sunday? Sunday is the biggest prop slate of the week, and every game on it is covered in our table above. The full board ranks the props where our projections sit furthest clear of the price, so you can work through the early window, the late window, and Sunday Night Football in one place. What are the best MNF and TNF player props tonight? Any Monday Night Football or Thursday Night Football prop clearing our value threshold sits on the board with the same edge percentage and probability as the rest of the slate. Standalone night games give the market the longest run at a number, so check the board close to kickoff rather than working off an edge you saw earlier in the week. How does Dimers choose the best NFL player props?"
-      ]
-    },
-    {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "title": "NFL Week 13 Player Props 12/4/26 – NFL Bets, Player Props and Predictions | The Propcast (Ep. 598)",
-      "description": "This show has the best analysis and information for making player prop betting picks on the upcoming NFL games.",
-      "published_date": "2026-12-04",
-      "domain": "sportsgamblingpodcast.com",
+      "url": "https://www.sportsbettingdime.com/news/nfl/week-10-nfl-player-props-picks-best-bets-predictions-every-team/",
+      "title": "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team",
+      "description": "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team on Sunday, November 15, 2026 in the 2026 NFL regular season.",
+      "published_date": "2026-11-15",
+      "domain": "sportsbettingdime.com",
       "content_type": "Article",
       "highlights": [
-        "NFL Week 13 Player Props 12/4/26 – NFL Bets, Player Props and Predictions | The Propcast (Ep. 598) NFL Week 13 Player Props 12/4/26 – NFL Bets, Player Props and Predictions | The Propcast (Ep. 598) The Propcast drops a football episode as Adam and Scott share their favorite player props for the NFL Week 13 Sunday slate. Adam and Scott each share three props before wrapping up the show with their best bets. Adam and Scott also create an Underdog Fantasy entry."
+        "Week 10 NFL Player Props Picks: Best Bets & Predictions for Every Team Week 10 in the 2026 NFL regular season has several attractive NFL player props to look at Some standout NFL player props include Derrick Henry, Fernando Mendoza and Travis Kelce Check out my Week 10 Player Props below for Sunday, November 15 The NFL Week 10 schedule still holds another 13 games and a full slate of player props to consider. This guide highlights one player-prop pick for each team, from receptions and passing touchdowns to field goals and anytime scorers. Below, you’ll find the complete picks table, three high-confidence selections, and matchup-by-matchup analysis to help compare the options. Check current odds and player availability before placing a wager. Best Week 10 NFL Player-Prop Picks & Predictions Team Opponent Best Player Prop Pick Arizona Cardinals LA Carson Beck Over 0.5 INTs (-189) Falcons KC Jahan Dotson Over 1.5 Receptions (-200) Ravens LAC Derrick Henry Under 1.5 Receptions (-208)",
+        "Los Angeles Rams ARI Cj Daniels Under 1.5 Receptions (-200) Miami Dolphins IND Kyle McCord Over 0.5 Passing TDs (-189) Vikings GB Jordan Mason Under 0.5 Receptions (-222) Patriots DET Eli Raridon Under 2.5 Receptions (-183) New Orleans Saints CAR Noah Fant Over 0.5 Receptions (-241) New York Jets BUF Geno Smith Under 1.5 Passing TDs (-222) Steelers CIN Chris Boswell Under 2.5 Extra Points (-189) 49ers DAL Kyle Juszczyk Under 0.5 Receptions (-227) Seahawks LV Tory Horton Over 0.5 Receptions (-213) Tennessee Titans JAX Cameron Ward Over 0.5 Passing TDs (-227) Odds in table from BetMGM on Nov 14 and are subject to change. Claim the BetMGM bonus code before wagering on Week 10. Top 3 High-Confidence Prop Highlights",
+        "Defensive schemes project to confuse Carson Beck, resulting in heavily juiced odds for him to throw an interception. The Rams should secure an early advantage and lean on the ground game. Fading Cj Daniels’ receptions represents a secure play within a run-heavy game script. Seahawks @ Raiders Prop Picks Seahawks: Tory Horton – Over 0.5 Receptions (-213) Raiders: Fernando Mendoza – Over 0.5 Passing TDs (-238) Seattle holds a 73.1% win probability as heavy road favorites. Tory Horton is confidently backed to catch at least one pass, operating as a reliable valve in an efficient aerial assault. Las Vegas projects to play from behind, relying heavily on Fernando Mendoza’s pocket presence. Backing Mendoza to throw at least one touchdown serves as a strongly correlated game-script play. 49ers @ Cowboys Prop Picks Cowboys: Dak Prescott – Over 1.5 Passing TDs (-182) 49ers: Kyle Juszczyk – Under 0.5 Receptions (-227)"
       ]
     }
   ],
-  "response_time_ms": 305,
+  "response_time_ms": 381,
   "api_cost": {
     "cost": 0.001,
     "details": "Search API request"
   },
   "balance": {
-    "before": 4.958,
-    "after": 4.957
+    "before": 4.957,
+    "after": 4.956
   }
 }
