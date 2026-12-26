@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-25T23:58:39.571Z",
+  "generatedAt": "2026-12-26T05:51:33.125Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -13,6 +13,11 @@
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50053878/week-4-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
       "title": "",
+      "week": 4
+    },
+    {
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-4-2026/",
+      "title": "Week 4 NFL Player Props: Best Prop Bets & Predictions",
       "week": 4
     },
     {
@@ -35,8 +40,8 @@
       "week": 4
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
-      "title": "",
+      "url": "https://www.dimers.com/props",
+      "title": "Best Prop Bets Today & Player Props for All Sports",
       "week": 16
     },
     {
@@ -45,24 +50,9 @@
       "week": 16
     },
     {
-      "url": "https://www.dimers.com/props",
-      "title": "Best Prop Bets Today & Player Props for All Sports",
-      "week": null
-    },
-    {
       "url": "https://www.dimers.com/nfl/best-bets",
       "title": "NFL Best Bets Today & +EV Picks",
       "week": 16
-    },
-    {
-      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
-      "title": "Best NFL PrizePicks Player Prop Bets Today (12/25/2026) | BettingPros",
-      "week": null
-    },
-    {
-      "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
-      "title": "NFL Player Props: Week 1 Picks & Predictions (2026) - FantasyPros",
-      "week": 1
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
@@ -75,9 +65,24 @@
       "week": 10
     },
     {
+      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
+      "title": "Best NFL PrizePicks Player Prop Bets Today (12/26/2026) | BettingPros",
+      "week": null
+    },
+    {
+      "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
+      "title": "NFL Player Props: Week 1 Picks & Predictions (2026) - FantasyPros",
+      "week": 1
+    },
+    {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
       "title": "2026 NFL Week 13 Best Bets, Picks, Predictions, Player Props, Odds: Texans vs Steelers, 49ers, Broncos, Bears - NBC Sports",
       "week": 13
+    },
+    {
+      "url": "https://www.bettingpros.com/ncaaf/picks/prop-bets/",
+      "title": "Week 15 Best College Football Player Prop Bets | BettingPros",
+      "week": 15
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
@@ -90,8 +95,9 @@
       "week": 16
     },
     {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "week": 13
+      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
+      "title": "",
+      "week": 3
     },
     {
       "url": "https://www.sportsbettingdime.com/news/nfl/week-10-nfl-player-props-picks-best-bets-predictions-every-team/",
@@ -99,14 +105,9 @@
       "week": 10
     },
     {
-      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "",
-      "week": 3
-    },
-    {
-      "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/reg/all/rushingyards/desc",
-      "title": "2026 NFL rushing stats - Players | NFL.com",
-      "week": null
+      "url": "https://www.dimers.com/nfl/props",
+      "title": "Best NFL Player Props Today & NFL Prop Bets",
+      "week": 16
     }
   ],
   "extractionFailures": []
