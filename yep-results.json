@@ -1,6 +1,6 @@
 {
   "success": true,
-  "request_id": "01a2b7a3-2164-7442-89e8-11f26758f69c",
+  "request_id": "01a2b8d8-7b87-7121-838c-69625c0539c2",
   "query": "NFL player prop bets expert picks Week 4 2026",
   "type": "highlights",
   "language": "en",
@@ -132,8 +132,8 @@
       "content_type": "Landing_Page",
       "highlights": [
         "NFL Predictions Free NFL predictions for moneyline, spread, and over/under bets. Click into each matchup for win probabilities, projected scores, and NFL computer picks for today's games and this week's full slate. Odds shown from bet365 You're currently viewing bet365 odds. Dimers Pro shows the best available odds across supported sportsbooks and prediction markets. Find the bets worth making Uncover where the data and the odds disagree, so you can spot the value and catch the best price before you bet. Unlimited betting picks and predictions Unlimited player projections and props Exclusive betting signals and insights AI betting assistant Full access on web and mobile app Featured offers Swipe across to view more offers FEATURED Bet $10 Get $200 in Bonus Bets Win or Lose T&Cs apply. Trade $25, Get $55 when you register with code \"DIMERS\" Deposit $10, Earn up to $70",
-        "These are our top three moneyline predictions for the week: Bengals 78.1% win probability @ Colts (1:30pm ET, Saturday) Vikings 72.4% win probability vs. Commanders (5:00pm ET, Saturday) Lions 72.1% win probability vs. Giants (5:15pm ET, Monday) See the full slate above for predictions on every NFL game this week. NFL computer picks and win probabilities Dimers gives NFL bettors a system instead of a hunch. Our NFL computer picks use machine learning and predictive modeling to assess every matchup, from Week 1 to the Super Bowl. We model the moneyline, spread, and over/under of each matchup on the weekly NFL slate. Each market gets a clear probability, giving you an evidence-based starting point for making quality NFL picks. Click \"See Matchup\" for the full breakdown of each NFL game this week. NFL predictions for today's and tonight's games",
-        "New DraftKings Customers: Bet $5+ Get $150 in Bonus Bets (Paid Over 14 Days) New DraftKings Predictions Customers: Spend $5, Get $150 in Bonuses or Crown Cash (Paid Over 14 Days) Sign Up Bet $5 Get $500 in No Sweats Bets Get $100 in Bonus When You Trade $1 for 5 Days $1,000 First Bet Reset Paid in Bonus Bets! NEW PLAYERS Bet $5, Get $150 in Bonus Bets Guaranteed (Paid over 15 days) T&Cs apply. LIMITED-TIME Bet $10 Get $150 in Bonus Bets if you Win your First Bet T&Cs apply. Top NFL predictions & picks for this week's games [12/26] For Week 16 of NFL action, the Bengals lead all win probabilities, the Bengals are the more likely winners, with a 78.1% chance of beating the Colts at Lucas Oil Stadium. The Vikings and Lions also rank among this week's leading moneyline favorites."
+        "These are our top three moneyline predictions for the week: Saints 72.3% win probability vs. Cardinals (10:00am ET, Sunday) Lions 72.1% win probability vs. Giants (5:15pm ET, Monday) Buccaneers 64.1% win probability @ Falcons (10:00am ET, Sunday) See the full slate above for predictions on every NFL game this week. NFL computer picks and win probabilities Dimers gives NFL bettors a system instead of a hunch. Our NFL computer picks use machine learning and predictive modeling to assess every matchup, from Week 1 to the Super Bowl. We model the moneyline, spread, and over/under of each matchup on the weekly NFL slate. Each market gets a clear probability, giving you an evidence-based starting point for making quality NFL picks. Click \"See Matchup\" for the full breakdown of each NFL game this week. NFL predictions for today's and tonight's games",
+        "New DraftKings Customers: Bet $5+ Get $150 in Bonus Bets (Paid Over 14 Days) New DraftKings Predictions Customers: Spend $5, Get $150 in Bonuses or Crown Cash (Paid Over 14 Days) Sign Up Bet $5 Get $500 in No Sweats Bets Get $100 in Bonus When You Trade $1 for 5 Days $1,000 First Bet Reset Paid in Bonus Bets! T&Cs apply. NEW PLAYERS Bet $5, Get $150 in Bonus Bets Guaranteed (Paid over 15 days) T&Cs apply. LIMITED-TIME Bet $10 Get $150 in Bonus Bets if you Win your First Bet T&Cs apply. Top NFL predictions & picks for this week's games [12/27] For Week 16 of NFL action, the Saints lead all win probabilities, the Saints are the more likely winners, with a 72.3% chance of beating the Cardinals at Caesars Superdome. The Lions and Buccaneers also rank among this week's leading moneyline favorites."
       ]
     },
     {
@@ -267,13 +267,13 @@
       ]
     }
   ],
-  "response_time_ms": 305,
+  "response_time_ms": 289,
   "api_cost": {
     "cost": 0.001,
     "details": "Search API request"
   },
   "balance": {
-    "before": 4.954,
-    "after": 4.953
+    "before": 4.953,
+    "after": 4.952
   }
 }
