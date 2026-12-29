@@ -1,18 +1,35 @@
 {
   "success": true,
-  "generatedAt": "2026-12-29T12:30:48.816Z",
+  "generatedAt": "2026-12-29T21:12:23.190Z",
   "inputArticleCount": 20,
-  "includedArticleCount": 0,
-  "excludedArticleCount": 20,
+  "includedArticleCount": 1,
+  "excludedArticleCount": 19,
   "extractionFailureCount": 0,
-  "propCount": 0,
-  "publishedWeek3SignalCount": 0,
-  "props": [],
-  "includedArticles": [],
+  "propCount": 1,
+  "publishedWeek3SignalCount": 1,
+  "props": [
+    {
+      "player": "Travis Kelce receptions",
+      "market": "Receptions",
+      "side": "OVER",
+      "line": 4.5,
+      "week": 3,
+      "source": {
+        "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games"
+      }
+    }
+  ],
+  "includedArticles": [
+    {
+      "url": "https://www.espn.com/espn/betting/story/_/id/49997133/week-3-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
+      "title": "NFL Week 3 betting guide: Analysis and top plays for Sunday's games - ESPN",
+      "week": 3
+    }
+  ],
   "excludedArticles": [
     {
       "url": "https://www.espn.com/espn/betting/story/_/id/50053878/week-4-nfl-odds-spreads-lines-props-best-bets-sunday-football-games",
-      "title": "",
+      "title": "Week 4 NFL best bets, analysis, game picks and props - ESPN",
       "week": 4
     },
     {
@@ -25,13 +42,13 @@
       "week": 4
     },
     {
-      "url": "https://www.bettingpros.com/nfl/stats/",
-      "title": "NFL Player & Team Stats (2026) | BettingPros",
+      "url": "https://betfanatics.com/sportsbook/nfl",
+      "title": "NFL Betting | Bet on NFL Online with Fanatics Sportsbook",
       "week": null
     },
     {
-      "url": "https://betfanatics.com/sportsbook/nfl",
-      "title": "NFL Betting | Bet on NFL Online with Fanatics Sportsbook",
+      "url": "https://www.bettingpros.com/nfl/stats/",
+      "title": "NFL Player & Team Stats (2026) | BettingPros",
       "week": null
     },
     {
@@ -40,19 +57,19 @@
       "week": 4
     },
     {
+      "url": "https://www.dimers.com/nfl/props",
+      "title": "Best NFL Player Props Today & NFL Prop Bets",
+      "week": 17
+    },
+    {
       "url": "https://www.dimers.com/nfl/predictions",
       "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
       "week": 17
     },
     {
       "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
-      "title": "Week 16 NFL Player Prop Odds & Picks: Lines & Best Bets",
-      "week": 16
-    },
-    {
-      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
-      "title": "Best NFL PrizePicks Player Prop Bets Today (12/29/2026) | BettingPros",
-      "week": null
+      "title": "Week 17 NFL Player Prop Odds & Picks: Lines & Best Bets",
+      "week": 17
     },
     {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
@@ -60,14 +77,14 @@
       "week": 4
     },
     {
+      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
+      "title": "Best NFL PrizePicks Player Prop Bets Today (12/29/2026) | BettingPros",
+      "week": null
+    },
+    {
       "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
       "title": "NFL Player Props: Week 1 Picks & Predictions (2026) - FantasyPros",
       "week": 1
-    },
-    {
-      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "title": "",
-      "week": 10
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-13-best-bets-picks-predictions-player-props-odds-texans-vs-steelers-49ers-broncos-bears",
@@ -75,38 +92,34 @@
       "week": 13
     },
     {
+      "url": "https://www.espn.com/espn/betting/story/_/id/50463729/week-10-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "title": "Week 10 NFL best bets, analysis, game picks and props - ESPN",
+      "week": 10
+    },
+    {
       "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-16-2026/",
       "title": "NFL Betting Primer, Picks & Predictions: Week 16 (2026) | BettingPros",
       "week": 16
     },
     {
+      "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-16-best-bets-picks-predictions-player-props-odds-chiefs-vs-49ers-jaguars-vs-cowboys",
+      "title": "2026 NFL Week 16 Best Bets, Picks, Predictions, Player Props, Odds: Chiefs vs 49ers, Jaguars vs Cowboys - NBC Sports",
+      "week": 16
+    },
+    {
+      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-49ers-vs-chiefs-week-16-2026/",
+      "title": "Best NFL Player Props & Picks: 49ers vs. Chiefs (Week 16) | BettingPros",
+      "week": 16
+    },
+    {
       "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "title": "",
+      "title": "NFL Week 16 picks, predictions, schedule, odds, fantasy tips - ESPN",
       "week": 16
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
       "title": "2026 NFL Week 10 Best Bets, Picks, Predictions, Player Props, Odds: Lions vs Patriots, Steelers vs Bengals - NBC Sports",
       "week": 10
-    },
-    {
-      "url": "https://www.nbcsports.com/betting/nfl/news/2026-christmas-day-nfl-week-16-best-bets-picks-predictions-props-odds-bears-vs-packers-broncos-vs-bills",
-      "title": "2026 Christmas Day NFL Week 16 Best Bets, Picks, Predictions, Props, Odds: Bears vs Packers, Broncos vs Bills - NBC Sports",
-      "week": 16
-    },
-    {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "week": 13
-    },
-    {
-      "url": "https://www.dimers.com/nfl/props",
-      "title": "Best NFL Player Props Today & NFL Prop Bets",
-      "week": 17
-    },
-    {
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-      "title": "2026-27 NFL Week 16 Picks: Best Bets For Every Game — Will&#x27;s Wagers | FOX Sports",
-      "week": 16
     }
   ],
   "extractionFailures": []
