@@ -1,6 +1,6 @@
 {
   "success": true,
-  "request_id": "01a2c6ca-cd8e-7310-a3b1-c93403409144",
+  "request_id": "01a2c947-d397-71a3-a572-97340a27c27d",
   "query": "NFL player prop bets expert picks Week 4 2026",
   "type": "highlights",
   "language": "en",
@@ -202,6 +202,19 @@
       ]
     },
     {
+      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-for-week-2-2026/",
+      "title": "Best NFL Player Props & Picks for Week 2 (2026)",
+      "description": "NFL Player Prop Bets, Odds, Picks & Predictions. View the best player prop bets for this week's slate with our NFL Prop Bet Cheat Sheet.",
+      "published_date": "2026-09-20",
+      "domain": "bettingpros.com",
+      "content_type": "Article",
+      "highlights": [
+        "The Cheat Sheet also finished 15-10 on NFL receiving yards props, producing a 21.9% ROI and 5.5 units of profit, while its passing yards picks posted a 22-16 record and a 13.3% ROI. Below, we break down our top NFL player prop bets for Week 2. From anytime touchdown scorer predictions to the best passing and receiving yardage props, these picks are built around the latest odds, expert projections and matchup data. NFL Player Props Rankings, Odds, Picks & Predictions We compiled several projection sources to come up with consensus projections. We then compared these projections to the NFL player prop bet odds from the sportsbooks to give you the best NFL player prop bet picks. View the best player prop bets for this week’s slate with our NFL Prop Bet Cheat Sheet. Best NFL Player Props for Week 2 Our NFL Player Prop Bet Cheat Sheet assists bettors by comparing lines from leading sportsbooks with our daily NFL projections. What is an NFL player prop bet?",
+        "Best NFL Player Props & Picks for Week 2 (2026) Week 2 of the NFL season brings a fresh slate of player prop betting opportunities, including anytime touchdown scorer, receiving yards and passing yards markets. With one week of meaningful data now available, bettors can begin evaluating player usage, target volume and offensive tendencies while comparing the latest NFL player prop odds across sportsbooks. The BettingPros Prop Bet Cheat Sheet enters Week 2 following a strong opening week. Its top anytime touchdown scorer picks went 10-5 for a 32.4% ROI and a profit of 4.9 units.",
+        "An NFL player prop bet is a type of wager where you’re betting on the performance of a specific player in a game rather than the overall outcome. For example, you might place a bet on how many passing yards a quarterback will throw for, or how many touchdowns a running back will score. It’s a fun way to get more invested in the action, especially if you’re confident in how a particular player will perform, regardless of who wins or loses the game. It’s like focusing on one slice of the pie instead of the whole thing. Get instant alerts when a line reaches your target via the BettingPros App >> Whether you're new to sports betting or a betting pro, our Sports Betting Strategy and Advice page is for you. You can get started with our 101 section - including 10 Sports Betting Tips for Beginners - or head to more advanced strategy - like Key Numbers When Betting Against the Spread - to learn more."
+      ]
+    },
+    {
       "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
       "title": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "description": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
@@ -241,17 +254,6 @@
       ]
     },
     {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "title": "NFL Week 13 Player Props 12/4/26 – NFL Bets, Player Props and Predictions | The Propcast (Ep. 598)",
-      "description": "This show has the best analysis and information for making player prop betting picks on the upcoming NFL games.",
-      "published_date": "2026-12-04",
-      "domain": "sportsgamblingpodcast.com",
-      "content_type": "Article",
-      "highlights": [
-        "NFL Week 13 Player Props 12/4/26 – NFL Bets, Player Props and Predictions | The Propcast (Ep. 598) NFL Week 13 Player Props 12/4/26 – NFL Bets, Player Props and Predictions | The Propcast (Ep. 598) The Propcast drops a football episode as Adam and Scott share their favorite player props for the NFL Week 13 Sunday slate. Adam and Scott each share three props before wrapping up the show with their best bets. Adam and Scott also create an Underdog Fantasy entry."
-      ]
-    },
-    {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-christmas-day-nfl-week-16-best-bets-picks-predictions-props-odds-bears-vs-packers-broncos-vs-bills",
       "title": "2026 Christmas Day NFL Week 16 Best Bets, Picks, Predictions, Props, Odds: Bears vs Packers, Broncos vs Bills",
       "description": "NBC Sports' Vaughn Dalzell breaks down his favorite Christmas Day bets in the NFL!",
@@ -265,13 +267,13 @@
       ]
     }
   ],
-  "response_time_ms": 251,
+  "response_time_ms": 271,
   "api_cost": {
     "cost": 0.001,
     "details": "Search API request"
   },
   "balance": {
-    "before": 4.945,
-    "after": 4.944
+    "before": 4.944,
+    "after": 4.943
   }
 }
