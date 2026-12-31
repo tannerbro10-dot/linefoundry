@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2026-12-31T17:53:51.524Z",
+  "generatedAt": "2026-12-31T23:35:56.878Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -25,14 +25,14 @@
       "week": 4
     },
     {
-      "url": "https://www.bettingpros.com/nfl/stats/",
-      "title": "NFL Player & Team Stats (2026) | BettingPros",
-      "week": null
-    },
-    {
       "url": "https://www.nbcsports.com/nfl/news/2026-nfl-week-4-early-odds-bills-favored-over-patriots-in-buffalo-rams-road-favorites-over-eagles",
       "title": "2026 NFL Week 4 early odds: Bills favored over Patriots in Buffalo, Rams road favorites over Eagles - NBC Sports",
       "week": 4
+    },
+    {
+      "url": "https://www.bettingpros.com/nfl/stats/",
+      "title": "NFL Player & Team Stats (2026) | BettingPros",
+      "week": null
     },
     {
       "url": "https://www.dimers.com/nfl/props",
@@ -40,13 +40,18 @@
       "week": 17
     },
     {
-      "url": "https://www.dimers.com/nfl/predictions",
-      "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
-      "week": 17
+      "url": "https://www.sportsbettingdime.com/news/nfl/4-bulletproof-nfl-player-prop-trends-you-need-to-tail-for-week-16/",
+      "title": "4 Bulletproof NFL Player Prop Trends You Need to Tail for Week 16",
+      "week": 16
     },
     {
       "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-odds-picks-predictions/",
       "title": "Week 17 NFL Player Prop Odds & Picks: Lines & Best Bets",
+      "week": 17
+    },
+    {
+      "url": "https://www.dimers.com/nfl/predictions",
+      "title": "NFL Predictions & Computer Picks, ATS, Straight Up & Scores",
       "week": 17
     },
     {
@@ -75,19 +80,14 @@
       "week": 13
     },
     {
-      "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-16-2026/",
-      "title": "NFL Betting Primer, Picks & Predictions: Week 16 (2026) | BettingPros",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+      "title": "",
       "week": 16
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-16-best-bets-picks-predictions-player-props-odds-chiefs-vs-49ers-jaguars-vs-cowboys",
       "title": "2026 NFL Week 16 Best Bets, Picks, Predictions, Player Props, Odds: Chiefs vs 49ers, Jaguars vs Cowboys - NBC Sports",
       "week": 16
-    },
-    {
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-for-week-2-2026/",
-      "title": "Best NFL Player Props & Picks for Week 2 (2026) | BettingPros",
-      "week": 2
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-10-best-bets-picks-predictions-player-props-odds-lions-vs-patriots-steelers-vs-bengals",
@@ -100,14 +100,14 @@
       "week": 3
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "title": "",
-      "week": 16
-    },
-    {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-christmas-day-nfl-week-16-best-bets-picks-predictions-props-odds-bears-vs-packers-broncos-vs-bills",
       "title": "2026 Christmas Day NFL Week 16 Best Bets, Picks, Predictions, Props, Odds: Bears vs Packers, Broncos vs Bills - NBC Sports",
       "week": 16
+    },
+    {
+      "url": "https://www.dimers.com/nfl/best-bets",
+      "title": "NFL Best Bets Today & +EV Picks",
+      "week": 17
     }
   ],
   "extractionFailures": []
