@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generatedAt": "2027-01-01T16:40:56.211Z",
+  "generatedAt": "2027-01-01T23:35:45.609Z",
   "inputArticleCount": 20,
   "includedArticleCount": 0,
   "excludedArticleCount": 20,
@@ -25,14 +25,14 @@
       "week": 4
     },
     {
-      "url": "https://www.nbcsports.com/nfl/news/2026-nfl-week-4-early-odds-bills-favored-over-patriots-in-buffalo-rams-road-favorites-over-eagles",
-      "title": "2026 NFL Week 4 early odds: Bills favored over Patriots in Buffalo, Rams road favorites over Eagles - NBC Sports",
-      "week": 4
-    },
-    {
       "url": "https://www.bettingpros.com/nfl/stats/",
       "title": "NFL Player & Team Stats (2026) | BettingPros",
       "week": null
+    },
+    {
+      "url": "https://www.nbcsports.com/nfl/news/2026-nfl-week-4-early-odds-bills-favored-over-patriots-in-buffalo-rams-road-favorites-over-eagles",
+      "title": "2026 NFL Week 4 early odds: Bills favored over Patriots in Buffalo, Rams road favorites over Eagles - NBC Sports",
+      "week": 4
     },
     {
       "url": "https://www.dimers.com/nfl/props",
@@ -60,14 +60,14 @@
       "week": null
     },
     {
-      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
-      "title": "Best NFL PrizePicks Player Prop Bets Today (1/1/2027) | BettingPros",
-      "week": null
-    },
-    {
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-4-lines-spreads-results-all-16-games",
       "title": "2026 NFL Odds Week 4: Lines, Spreads, Results For All 16 Games | FOX Sports",
       "week": 4
+    },
+    {
+      "url": "https://www.bettingpros.com/picks/prizepicks/nfl/",
+      "title": "Best NFL PrizePicks Player Prop Bets Today (1/1/2027) | BettingPros",
+      "week": null
     },
     {
       "url": "https://www.fantasypros.com/2026/09/nfl-player-props-week-1-picks-predictions-2026/",
@@ -85,9 +85,9 @@
       "week": 10
     },
     {
-      "url": "https://www.bettingpros.com/articles/best-nfl-player-props-picks-for-week-2-2026/",
-      "title": "Best NFL Player Props & Picks for Week 2 (2026) | BettingPros",
-      "week": 2
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+      "title": "",
+      "week": 16
     },
     {
       "url": "https://www.nbcsports.com/betting/nfl/news/2026-nfl-week-16-best-bets-picks-predictions-player-props-odds-chiefs-vs-49ers-jaguars-vs-cowboys",
@@ -100,13 +100,14 @@
       "week": 3
     },
     {
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "title": "",
-      "week": 16
+      "url": "https://www.dimers.com/nfl/best-bets",
+      "title": "NFL Best Bets Today & +EV Picks",
+      "week": 17
     },
     {
-      "url": "https://www.sportsgamblingpodcast.com/2026/12/04/nfl-week-13-player-props-12-4-26-nfl-bets-player-props-and-predictions-the-propcast-ep-598/",
-      "week": 13
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
+      "title": "2026-27 NFL Week 16 Picks: Best Bets For Every Game — Will&#x27;s Wagers | FOX Sports",
+      "week": 16
     }
   ],
   "extractionFailures": []
